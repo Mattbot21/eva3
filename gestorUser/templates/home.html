@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuela Chucky De M & M </title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm" id="navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4 text-white" href="/">🎓 Escuela Chucky M&M</a>
+    <div>
+      <a class="btn btn-light fw-bold px-4" href="{% url 'login' %}">Ingresar</a>
+
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container text-center hero-content">
+    <h1 class="display-3 fw-bold">Bienvenido a la Plataforma Educativa</h1>
+    <p class="lead fs-4 mt-3">Gestión profesional de Cursos y Alumnos con acceso seguro y moderno.</p>
+    <a href="/login/" class="btn btn-light btn-lg fw-bold px-5 py-2 mt-3">Ingresar al Panel</a>
+  </div>
+</header>
+
+<!-- FEATURES -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4 text-danger">Características Principales</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card-feat shadow">
+          <i class="bi bi-people-fill feature-icon"></i>
+          <h4 class="fw-bold mt-3">Gestión de Usuarios</h4>
+          <p>Control de acceso con roles de administrador y usuario normal.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card-feat shadow">
+          <i class="bi bi-journal-bookmark feature-icon"></i>
+          <h4 class="fw-bold mt-3">Cursos y Alumnos</h4>
+          <p>Registrar, visualizar, actualizar y eliminar toda la información académica.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card-feat shadow">
+          <i class="bi bi-shield-lock-fill feature-icon"></i>
+          <h4 class="fw-bold mt-3">Seguridad</h4>
+          <p>Acceso protegido con login y gestión de sesión.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="text-center py-4 bg-dark text-white">
+  <p class="mb-0"> 2025 — Proyecto Django / Escuela Chucky M&M — Desarrollado por Maxi B. y Mati F.</p>
+</footer>
+
+</body>
+</html>

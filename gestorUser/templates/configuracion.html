@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<div style="background: linear-gradient(135deg, #1e1e2f, #23243a);
+            min-height: 90vh; padding: 40px; border-radius: 12px;">
+
+    <div class="d-flex justify-content-between align-items-center">
+        <h2 style="color: white; font-weight: 700;">
+            ⚙ Configuración del Sistema
+        </h2>
+
+        <a href="{% url 'dashboard' %}" class="btn btn-outline-light fw-bold">
+            <i class="bi bi-arrow-left-circle"></i> Volver al Dashboard
+        </a>
+    </div>
+
+    <p style="color: #d1d1d1;">Administra los ajustes generales del sistema.</p>
+
+    <!-- TARJETA PRINCIPAL -->
+    <div style="background: #2e2f45; padding: 25px; border-radius: 12px; margin-top: 25px;">
+        <h4 style="color: #ffcc70;">
+            🔧 Opciones de configuración
+        </h4>
+        <p style="color: #bdbddd;">
+            Próximamente: Personalización, seguridad y opciones avanzadas.
+        </p>
+
+        <ul style="color: #fff; margin-left: 20px;">
+            <li>Cambiar contraseña del usuario</li>
+            <li> Ajustes visuales del sistema</li>
+            <li> Respaldo de datos</li>
+        </ul>
+    </div>
+
+    <!-- INFORMACIÓN DEL SISTEMA -->
+    <div style="background: #1a1b2e; padding: 20px; border-radius: 12px; margin-top: 35px;">
+        <h5 style="color: #4dd0e1; font-weight: 700;"> Información del Sistema</h5>
+
+        <p style="color: white; margin: 0;">💻 Versión del sistema: <strong>3.0.2 — Estable</strong></p>
+        <p style="color: white; margin: 0;">📅 Última actualización: 28 / Noviembre / 2025</p>
+        <p style="color: white; margin: 0;">🏫 Proyecto académico — INACAP / Programación Back-End</p>
+    </div>
+
+    <!-- CREDITOS -->
+    <footer style="margin-top: 40px; text-align: center; color: #d1d1d1; font-size: 14px;">
+        Creado por <strong>Maximiliano & Matías</strong>
+    </footer>
+
+</div>
+
+{% endblock %}

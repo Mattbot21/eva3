@@ -1,0 +1,5 @@
+<h1>Panel Administrador</h1>
+<p>Bienvenido {{ request.user.username }}</p>
+<a href="{% url 'logout' %}">Cerrar sesión</a>
+<a href="/cursos/">Gestionar Cursos</a><br>
+<a href="/cursos/alumnos/">Gestionar Alumnos</a><br>

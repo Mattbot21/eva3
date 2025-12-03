@@ -1,0 +1,51 @@
+#navbar {
+  background-color: #D80000; /* Rojo INACAP */
+    height: 75px;
+}
+
+.hero {
+    padding-top: 260px !important; /* BAJA EL TEXTO DEL HERO */
+    padding-bottom: 200px;
+    width: 100%;
+    min-height: 100vh; /* que ocupe la pantalla completa */
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("../img/escuela.png") center/cover no-repeat;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 6px black;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.hero-content {
+    animation: fadeIn 1.5s ease-out forwards;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Feature cards */
+.card-feat {
+    padding: 25px;
+    border-radius: 12px;
+    background: white;
+}
+
+.feature-icon {
+    font-size: 4rem;
+    color: #D80000;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+}
+

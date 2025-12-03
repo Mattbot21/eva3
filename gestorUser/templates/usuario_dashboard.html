@@ -1,0 +1,4 @@
+<h1>Panel Usuario Normal</h1>
+<p>Bienvenido {{ request.user.username }}</p>
+<a href="{% url 'logout' %}">Cerrar sesión</a>
+<a href="/cursos/">Ver Cursos</a><br>

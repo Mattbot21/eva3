@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container mt-4">
+
+    <h2 class="fw-bold text-danger">
+        <i class="bi bi-bar-chart-line-fill"></i> Reportes — Estadísticas
+    </h2>
+    <a href="{% url 'reporte_pdf' %}" class="btn btn-danger fw-bold mb-3">
+    <i class="bi bi-filetype-pdf"></i> Descargar PDF
+</a>
+
+    <p class="text-muted">Gráfico de ejemplo con cursos y cantidad de alumnos.</p>
+
+    <canvas id="graficoCursos"></canvas>
+
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    // Esperar a que cargue el DOM
+    document.addEventListener('DOMContentLoaded', function () {
+        const ctx = document.getElementById('graficoCursos').getContext('2d');
+
+        // Datos de ejemplo (pueden ser cualquiera para la demo)
+        const labels = ['Matemática', 'Lenguaje', 'Historia', 'Inglés'];
+        const valores = [10, 15, 8, 12];
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Cantidad de alumnos',
+                    data: valores,
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    });
+</script>
+
+{% endblock %}
